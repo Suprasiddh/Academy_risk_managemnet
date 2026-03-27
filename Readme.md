@@ -41,7 +41,7 @@ pip install pandas numpy scikit-learn xgboost imbalanced-learn shap matplotlib s
 2.  Ensure the dataset `Student_performance_data _.csv` is in the root directory.
 3.  Open the Jupyter Notebook:
     ```bash
-    jupyter notebook Untitled8.ipynb
+    jupyter notebook Academy_risk_management.ipynb
     ```
 
 ## Model Performance
